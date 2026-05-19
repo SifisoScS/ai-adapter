@@ -1,0 +1,10 @@
+{
+  "system": "ai-platforms",
+  "role": "module",
+  "related": [
+    "ai-router",
+    "ai-connector",
+    "ai-normalizer",
+    "ai-profiler"
+  ]
+}
